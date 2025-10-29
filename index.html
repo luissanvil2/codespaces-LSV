@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un día en las carreras</title>
+    <script src="./css/tailwindcss.js"></script>
+    <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+    <div class="container mx-auto mt-1 mb-5 pb-5 bg-green-600">     
+        <header id="header" class="bg-orange-50 p-3 font-bold">
+            Examen - UN DIA EN LAS CARRERAS
+        </header>
+
+
+        <main class="max-w-2xl mx-auto">
+<!-- 
+            TAREA 1: 
+                Haz que los caballos de la computadora cada 3.5 segundos si se genera un numero aleatorio entre 0,1,2 si este es un 0 
+                avancen una casilla en su pista hasta que lleguen al final
+-->
+
+                <div class="grid grid-cols-10 gap-0 mt-10">
+                        <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">0<img id="caballo1" src="img/Computer1.png"></div>
+                        <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">1</div>
+                        <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">2</div>
+                        <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">3</div>
+                        <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">4</div>
+                        <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">5</div>
+                        <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">6</div>
+                        <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">7</div>
+                        <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">8</div>
+                        <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">9</div>
+                </div>
+
+
+                <div class="grid grid-cols-10 gap-0 mt-10">
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">0<img id="caballo2" src="img/Computer2.png"></div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">1</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">2</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">3</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">4</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">5</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">6</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">7</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">8</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">9</div>
+                </div>
+    
+                
+                <div class="grid grid-cols-10 gap-0 mt-10">
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">0<img id="caballo3" src="img/Jugador.png"></div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">1</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">2</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">3</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">4</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">5</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">6</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">7</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">8</div>
+                    <div class="fondo  w-25 h-24 text-center text-neutral-100 text-xl">9</div>
+                </div>
+                <span class=" text-neutral-100 underline decoration-indigo-500 text-2xl jugador">JUGADOR</span>
+                <span class=" text-neutral-100 underline decoration-indigo-500 text-2xl computadora1">COMPUTADORA</span>
+                <span class=" text-neutral-100 underline decoration-indigo-500 text-2xl computadora2">COMPUTADORA</span>
+
+<!-- 
+            TAREA 2: 
+                Haz que se generen tres números aleatorios entre el 1 y el 9,  
+                a continuación crea una pregunta que sea la suma de los dos numeros multiplicados por el tercero
+                de la siguiente forma:
+                (num1+num2)*num3
+
+                Por ejemplo:
+                (2+6)*5
+
+                Pon esta operación (no el resultado de la operación) en el input id="pregunta"
+-->
+
+<!-- 
+            TAREA 3: 
+                Haz que cada vez que el usuario acierte el resultado de la operación anterior se genere una nueva operación 
+                y su caballo avance una posición hasta el final de su pista.
+-->
+                <div class="flex justify-center mb-10 mt-10">
+                    <button id="mensaje" class="w-60 bg-lime-200 opacity-90 mr-5 uppercase font-bold px-2 py-3" 
+                        type="button">Corre!!</button>
+                 </div>
+
+<!-- 
+            TAREA 4: 
+                Haz que si algún caballo llega hasta el final de su pista se detenga el juego:
+                    - Si el caballo que llegó es el del jugador aparezca "Ganaste!" en el boton id="mensaje" 
+                    - Si es algún caballo de la computadora aparezca "Ganó la Computadora!" en el boton id="mensaje" 
+               Si no ha llegado ningún caballo al final aparezca "Corre!" en el boton id="mensaje" 
+-->
+
+<!-- 
+            TAREA 5: 
+                Haz que hasta que el usuario no pulse en el button id="partida" no comience el juego.
+                Cada vez que el usuario pulse el button id="partida" debe comenzar un nuevo juego.
+                Todo debe funcionar correctamente.
+-->
+
+                <div class="flex flex-col">
+                    <p class="max-w-lg mx-auto">
+                        <span class="text-neutral-100 text-xl">Pregunta: </span><input type="text" readonly  id="pregunta" class="text-xl bg-gray-100 border-2 border-lime-900 shadow p-3" value=""></input>
+                    </p>
+                    <p class="flex justify-center mb-10 mt-10">
+                        <button id="partida" class="w-1/2 bg-blue-600 mx-3 px-2 py-3 text-white items-center opacity-90 mr-5 uppercase font-bold" 
+                       type="button">Nueva Partida!!
+                        </button>
+                    </p>
+                </div>
+ 
+   
+  </body>
+  <script src="./js/app_repaso.js"></script>
+</html>
